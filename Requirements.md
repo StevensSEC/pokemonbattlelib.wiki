@@ -34,8 +34,8 @@ Each move that each Pokemon has will:
 - Have a priority. This is represented using an integer ranging from +5 to -7. This is used to determine which moves go before others. Pokemon using moves in the same priority bracket compare each other's Speed to determine who goes first, otherwise moves in higher priority brackets go before moves in lower ones.
 
 Many moves will:
-- Have a power. This is expressed as an integer in some multiple of 5, capped at 250. Physical and special moves have this variable, while status moves do not. This value effects how much damage a move will do, moves that have higher power do more damage. 
-    - Moves that have variable power or always deal exactly enough damage to knock out the opposing Pokemon do not have power.
+- Have a power. This is expressed as an integer in some multiple of 5, capped at 250. Physical and special moves have this variable, while status moves do not. This value effects how much damage a move will do - moves that have higher power do more damage. 
+    - Moves that have variable power or always deal exactly enough damage to knock out the opposing Pokemon do not have a listed power.
 - Have an accuracy. This is expressed as an integer between 30 and 100 (inclusive) that is some multiple of 5. Represents the percentage odds of a move landing given no changes to the user's accuracy during battle or it's target's evasion. Some physical, special, and status moves have this variable. 
     - Physical and special moves that cannot miss and bypass the accuracy check do not have an accuracy.
     - Status moves that target the user cannot miss and have no accuracy.
@@ -55,9 +55,15 @@ Each battler chooses from one of these options per turn:
 - Switch Pokemon: choose another Pokemon from among the party to switch the current Pokemon out to.
 - Run away: flee the battle if its against a wild Pokemon, ending the battle. A battle against a Trainer cannot be fled from.
 
-Each turn all priority brackets are evaluated starting from the highest to the lowest and each   All of these actions *except for using a move* occur in the highest priority bracket, one higher than the highest priority a move can have. 
+Each turn all priority brackets are evaluated starting from the highest to the lowest and each action that is chosen for each Pokemon is carried out. If multiple Pokemon take an action in the same priority bracket, the Pokemon with the higher Speed go first. If all Pokemon in the same priority bracket have the same Speed, the one that goes first is chosen randomly from among them. All of these actions *except for using a move* occur in the highest priority bracket, one higher than the highest priority a move can have. 
 
 (The only exception is the move Pursuit, which always occurs before a Pokemon switches out.)
 
 #### Using a Move
+
+When a physical or special move is used, it deals damage (loss of HP) to the target, then any side effects that the move have a chance to occur. Damage to target Pokemon is computed using this formula:
+
+![2 times Level all over 5 plus 2 preceding quantity surrounded by parentheses times Power times quantity effectiveAtk over effectiveDef entire preceding quantity over 50 entire preceding quantity plus 2 entire preceding quantity times Modifier]()
+
+
 
