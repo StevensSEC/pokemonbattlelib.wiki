@@ -102,96 +102,96 @@ Status moves do not deal damage directly, and can inflict a status condition, ra
 There are four kinds of items that can be used by a Trainer during a Pokemon battle:
 
 HP/PP Restore items: these items recover a Pokemon’s HP or PP. These cannot be used during a battle against another player Trainer, but can be used during a battle against an NPC Trainer, or a wild Pokemon battle. These items include:
-HP Restoring:
-Potion
-Super Potion
-Hyper Potion
-Max Potion
-Full Restore
-Berry Juice
-Energy Powder
-Energy Root
-Fresh Water
-Lemonade
-Moomoo Milk
-Rage Candy Bar
-Sacred Ash
-Soda Pop
-Aguav Berry
-Enigma Berry
-Figy Berry
-Iapapa Berry
-Mago Berry
-Oran Berry
-Sitrus Berry
-Wiki Berry
-PP Restoring:
-Elixir
-Ether
-Leppa Berry
-Max Elixir
-Max Ether
-Status Restore: these items can cure all non-volatile status conditions and some volatile ones. These cannot be used during a battle against another player Trainer, but can be used during a battle against an NPC Trainer, or a wild Pokemon battle. These items include:
-Antidote
-Aspear Berry
-Awakening
-Persim Berry
-Blue Flute
-Burn Heal
-Cheri Berry
-Chesto Berry
-Full Heal
-Full Restore
-Heal Powder
-Ice Heal
-Lava Cookie
-Lum Berry
-Max Revive
-Old Gateau
-Paralyze Heal
-Pecha Berry
-Rage Candy Bar
-Rawst Berry
-Red Flute
-Revive
-Revival Herb
-Sacred Ash
-Yellow Flute
-Poke Balls: Used for catching wild Pokemon - can only be used during Wild Pokemon battles. Using a Poke Ball of any kind during a Trainer battle causes the opposing Trainer to block the Poke Ball, consuming it and wasting the user’s turn. Poke Ball items are as follows:
-Poke Ball
-Great Ball
-Ultra Ball
-Master Ball
-Safari Ball
-Fast Ball
-Level Ball
-Lure Ball
-Heavy Ball
-Love Ball
-Heavy Ball
-Friend Ball
-Moon Ball
-Sport Ball
-Net Ball
-Nest Ball
-Repeat Ball
-Timer Ball
-Luxury Ball
-Premier Ball
-Dive Ball
-Dusk Ball
-Heal Ball
-Quick Ball
-Park Ball
-Battle Items: battle items are items that temporarily change the stats of a user’s Pokemon, similar to some status moves. Battle items can be used during wild Pokemon battles and battles with NPC Trainers, but not during battles with other player Trainers. The battle items are as follows:
-X Attack
-X Defense
-X Sp. Atk
-X Sp. Def
-X Speed
-X Accuracy
-Dire Hit
-Guard Spec.
+- HP Restoring:
+    - Potion
+    - Super Potion
+    - Hyper Potion
+    - Max Potion
+    - Full Restore
+    - Berry Juice
+    - Energy Powder
+    - Energy Root
+    - Fresh Water
+    - Lemonade
+    - Moomoo Milk
+    - Rage Candy Bar
+    - Sacred Ash
+    - Soda Pop
+    - Aguav Berry
+    - Enigma Berry
+    - Figy Berry
+    - Iapapa Berry
+    - Mago Berry
+    - Oran Berry
+    - Sitrus Berry
+    - Wiki Berry
+- PP Restoring:
+    - Elixir
+    - Ether
+    - Leppa Berry
+    - Max Elixir
+    - Max Ether
+- Status Restore: these items can cure all non-volatile status conditions and some volatile ones. These cannot be used during a battle against another player Trainer, but can be used during a battle against an NPC Trainer, or a wild Pokemon battle. These items include:
+    - Antidote
+    - Aspear Berry
+    - Awakening
+    - Persim Berry
+    - Blue Flute
+    - Burn Heal
+    - Cheri Berry
+    - Chesto Berry
+    - Full Heal
+    - Full Restore
+    - Heal Powder
+    - Ice Heal
+    - Lava Cookie
+    - Lum Berry
+    - Max Revive
+    - Old Gateau
+    - Paralyze Heal
+    - Pecha Berry
+    - Rage Candy Bar
+    - Rawst Berry
+    - Red Flute
+    - Revive
+    - Revival Herb
+    - Sacred Ash
+    - Yellow Flute
+- Poke Balls: Used for catching wild Pokemon - can only be used during Wild Pokemon battles. Using a Poke Ball of any kind during a Trainer battle causes the opposing Trainer to block the Poke Ball, consuming it and wasting the user’s turn. Poke Ball items are as follows:
+    - Poke Ball
+    - Great Ball
+    - Ultra Ball
+    - Master Ball
+    - Safari Ball
+    - Fast Ball
+    - Level Ball
+    - Lure Ball
+    - Heavy Ball
+    - Love Ball
+    - Heavy Ball
+    - Friend Ball
+    - Moon Ball
+    - Sport Ball
+    - Net Ball
+    - Nest Ball
+    - Repeat Ball
+    - Timer Ball
+    - Luxury Ball
+    - Premier Ball
+    - Dive Ball
+    - Dusk Ball
+    - Heal Ball
+    - Quick Ball
+    - Park Ball
+- Battle Items: battle items are items that temporarily change the stats of a user’s Pokemon, similar to some status moves. Battle items can be used during wild Pokemon battles and battles with NPC Trainers, but not during battles with other player Trainers. The battle items are as follows:
+    - X Attack
+    - X Defense
+    - X Sp. Atk
+    - X Sp. Def
+    - X Speed
+    - X Accuracy
+    - Dire Hit
+    - Guard Spec.
 
 #### Pokemon (Switching out)
 
@@ -222,11 +222,11 @@ There are various ways that the state of a battle can change, besides the active
 
 Non-volatile status conditions are relatively permanent, but a Pokemon can only be affected by one at a time. Here are the the non-volatile status conditions:
 
-Burn: A burn inflicts damage equal to ⅛ of the Pokemon’s max HP at the end of the Pokemon’s turn, after all Pokemon/Trainers have acted during the battle. Additionally, it reduces the damage that physical moves can inflict, as discussed in the section on damage calculation. Fire-type Pokemon cannot be burned.
-Freeze: A frozen Pokemon cannot take action (use a move) for an indeterminate amount of turns. Each turn, including the turn the Pokemon is frozen on, when the Pokemon would take its action, there is a 20% chance for the Pokemon to thaw out and take its action. If a frozen Pokemon is affected by a damaging Fire-type move, it thaws out immediately.
-Paralysis: A paralyzed Pokemon has its Speed reduced by 75%. Additionally, there is a 25% chance that on its turn it will be unable to take an action.
-Poison: A poisoning inflicts damage equal to ⅛ of the Pokemon’s max HP at the end of the Pokemon’s turn, after all Pokemon/Trainers have acted during the battle.
-Bad Poison: A bad poisoning inflicts damage equal to 
+- Burn: A burn inflicts damage equal to ⅛ of the Pokemon’s max HP at the end of the Pokemon’s turn, after all Pokemon/Trainers have acted during the battle. Additionally, it reduces the damage that physical moves can inflict, as discussed in the section on damage calculation. - Fire-type Pokemon cannot be burned.
+- Freeze: A frozen Pokemon cannot take action (use a move) for an indeterminate amount of turns. Each turn, including the turn the Pokemon is frozen on, when the Pokemon would take its action, there is a 20% chance for the Pokemon to thaw out and take its action. If a frozen Pokemon is affected by a damaging Fire-type move, it thaws out immediately.
+- Paralysis: A paralyzed Pokemon has its Speed reduced by 75%. Additionally, there is a 25% chance that on its turn it will be unable to take an action.
+- Poison: A poisoning inflicts damage equal to ⅛ of the Pokemon’s max HP at the end of the Pokemon’s turn, after all Pokemon/Trainers have acted during the battle.
+- Bad Poison: A bad poisoning inflicts damage equal to 
 
 ##### Volatile status conditions
 #### In-battle stat changes
