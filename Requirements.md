@@ -61,9 +61,57 @@ Each turn all priority brackets are evaluated starting from the highest to the l
 
 #### Using a Move
 
+##### Physical and Special Moves
+
 When a physical or special move is used, it deals damage (loss of HP) to the target, then any side effects that the move have a chance to occur. Damage to target Pokemon is computed using this formula:
 
-![2 times Level all over 5 plus 2 preceding quantity surrounded by parentheses times Power times quantity effectiveAtk over effectiveDef entire preceding quantity over 50 entire preceding quantity plus 2 entire preceding quantity times Modifier]()
+[[https://github.com/StevensSEC/pokemonbattlelib/blob/main/wiki/damage_formula.png]]
 
+and *Modifier* is made up of
 
+`Modifier = Targets * Weather * Critical * random * STAB * Type * Burn * other`
+
+Here's the meaning and value of each factor of *Modifier*:
+- *Targets* is either 0.75 or 1. Its 0.75 if the move targets multiple opponents, and 1 if it only targets one opponent.
+- *Weather* is 0.5, 1, or 1.5. If a Water-type move is used during rain, or a Fire-type move is used during harsh sunlight, this value is 1.5. If a Fire-type move is used during rain or a Water-type move is used during harsh sunlight, this value is 0.5. Otherwise, this value is 1.
+- *Critical* is 1 or 2. This value is 2 when the move used is a critical hit, and 1 otherwise.
+- *random* is a random percentage between 0.85 and 1.00 (inclusive).
+- *STAB* (same-type attack bonus) can be 1, 1.5, or 2. This value is 1.5 if the type of the move matches one of the user's types. This value is 2 if the move matches one of the user's types and the user has the Ability Adaptability. Otherwise, this value is 1.
+- *Type* is 0, 0.25, 0.5, 1, 2, or 4. These values correspond the type effectiveness of the move against the target's types:
+    - 0 if the target has any type that makes the move ineffective against that type (e.g. Normal-type move targeting Ghost type, Normal-type move targeting Ghost-Psychic type)
+    - 0.25 if the target would resist the move with both of its types (e.g. Fire-type move targeting a Dragon-Water type)
+    - 0.5 if the target would resist the move with only one of its types (e.g Fire-type move targeting a Water type, Fire-type move targeting a Normal-Water type)
+    - 1 if the move has normal effectiveness against the target type (e.g. Normal-type move against a Normal type)
+    - 1 if the move is super effective against one of its target's types but not very effective against the other (Fire-type move targeting a Bug-Water type)
+    - 2 if the move is super effective against only one of its target's types (e.g. Fire-type move targeting a Grass type)
+    - 4 if the move is super effective against both of its target's types (e.g. Fire-type move targeting a Grass-Bug type)
+- *Burn* can be 0.5 or 1. Burn is 0.5 if the user has the burned status condition, its Ability is not Guts, and its using a physical attacking move. Otherwise, its 1.
+- *other* can be any value between 0 and 4 (inclusive). *other* is influenced by various Abilities, items, and move side effects and will be discussed in further detail in another section. If multiple effects influencing the other factor apply, the effects are multiplicative.
+
+The value of each step in the damage calculation is done using truncated integer division - any decimal that would occur as the result of a division operation is truncated and rounded down to the nearest integer. If the returned value of this calculation would be 0, it is set to 1 instead.
+
+Each physical or special move has a chance of landing a critical hit. The odds of this occurring are discussed in further detail in the In-Battle Status Changes section.
+
+##### Status Moves
+
+Status moves do not deal damage directly, and can inflict a status condition, raise or lower stats, change the weather conditions, and some other effects.
+
+#### Using an item
+#### Switching Out
+#### Running Away
+### Battle State
+#### Status Conditions
+##### Non-volatile status conditions
+##### Volatile status conditions
+#### In-battle stat changes
+#### Weather
+### End of Battle
+## Miscellaneous
+### List of items with an in-battle effect when held
+### All Natures and the stats they affect
+### Type effectiveness chart
+### List of Pokemon whose base stats vary by Forme
+### List of moves that have no listed power
+### List of moves that have no listed accuracy
+### What can affect the *other* factor in damage calculation
 
