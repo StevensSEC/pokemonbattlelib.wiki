@@ -110,7 +110,9 @@ Status moves do not deal damage directly, and can inflict a status condition, ra
 There are four kinds of items that can be used by a Trainer during a Pokemon battle:
 
 HP/PP Restore items: these items recover a Pokemon’s HP or PP. These cannot be used during a battle against another player Trainer, but can be used during a battle against an NPC Trainer, or a wild Pokemon battle. These items include:
-- HP Restoring:
+
+HP Restoring:
+
 - Potion
 - Super Potion
 - Hyper Potion
@@ -133,13 +135,17 @@ HP/PP Restore items: these items recover a Pokemon’s HP or PP. These cannot be
 - Oran Berry
 - Sitrus Berry
 - Wiki Berry
-- PP Restoring:
+
+ PP Restoring:
+
 - Elixir
 - Ether
 - Leppa Berry
 - Max Elixir
 - Max Ether
+
 Status Restore: these items can cure all non-volatile status conditions and some volatile ones. These cannot be used during a battle against another player Trainer, but can be used during a battle against an NPC Trainer, or a wild Pokemon battle. These items include:
+
 - Antidote
 - Aspear Berry
 - Awakening
@@ -165,7 +171,9 @@ Status Restore: these items can cure all non-volatile status conditions and some
 - Revival Herb
 - Sacred Ash
 - Yellow Flute
+
 Poke Balls: Used for catching wild Pokemon - can only be used during Wild Pokemon battles. Using a Poke Ball of any kind during a Trainer battle causes the opposing Trainer to block the Poke Ball, consuming it and wasting the user’s turn. Poke Ball items are as follows:
+
 - Poke Ball
 - Great Ball
 - Ultra Ball
@@ -191,7 +199,9 @@ Poke Balls: Used for catching wild Pokemon - can only be used during Wild Pokemo
 - Heal Ball
 - Quick Ball
 - Park Ball
+
 Battle Items: battle items are items that temporarily change the stats of a user’s Pokemon, similar to some status moves. Battle items can be used during wild Pokemon battles and battles with NPC Trainers, but not during battles with other player Trainers. The battle items are as follows:
+
 - X Attack
 - X Defense
 - X Sp. Atk
