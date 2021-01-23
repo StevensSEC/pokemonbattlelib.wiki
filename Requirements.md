@@ -111,105 +111,11 @@ There are four kinds of items that can be used by a Trainer during a Pokemon bat
 
 HP/PP Restore items: these items recover a Pokemon’s HP or PP. These cannot be used during a battle against another player Trainer, but can be used during a battle against an NPC Trainer, or a wild Pokemon battle. These items include:
 
-HP Restoring:
-
-- Potion
-- Super Potion
-- Hyper Potion
-- Max Potion
-- Full Restore
-- Berry Juice
-- Energy Powder
-- Energy Root
-- Fresh Water
-- Lemonade
-- Moomoo Milk
-- Rage Candy Bar
-- Sacred Ash
-- Soda Pop
-- Aguav Berry
-- Enigma Berry
-- Figy Berry
-- Iapapa Berry
-- Mago Berry
-- Oran Berry
-- Sitrus Berry
-- Wiki Berry
-
- PP Restoring:
-
-- Elixir
-- Ether
-- Leppa Berry
-- Max Elixir
-- Max Ether
-
 Status Restore: these items can cure all non-volatile status conditions and some volatile ones. These cannot be used during a battle against another player Trainer, but can be used during a battle against an NPC Trainer, or a wild Pokemon battle. These items include:
-
-- Antidote
-- Aspear Berry
-- Awakening
-- Persim Berry
-- Blue Flute
-- Burn Heal
-- Cheri Berry
-- Chesto Berry
-- Full Heal
-- Full Restore
-- Heal Powder
-- Ice Heal
-- Lava Cookie
-- Lum Berry
-- Max Revive
-- Old Gateau
-- Paralyze Heal
-- Pecha Berry
-- Rage Candy Bar
-- Rawst Berry
-- Red Flute
-- Revive
-- Revival Herb
-- Sacred Ash
-- Yellow Flute
 
 Poke Balls: Used for catching wild Pokemon - can only be used during Wild Pokemon battles. Using a Poke Ball of any kind during a Trainer battle causes the opposing Trainer to block the Poke Ball, consuming it and wasting the user’s turn. Poke Ball items are as follows:
 
-- Poke Ball
-- Great Ball
-- Ultra Ball
-- Master Ball
-- Safari Ball
-- Fast Ball
-- Level Ball
-- Lure Ball
-- Heavy Ball
-- Love Ball
-- Heavy Ball
-- Friend Ball
-- Moon Ball
-- Sport Ball
-- Net Ball
-- Nest Ball
-- Repeat Ball
-- Timer Ball
-- Luxury Ball
-- Premier Ball
-- Dive Ball
-- Dusk Ball
-- Heal Ball
-- Quick Ball
-- Park Ball
-
 Battle Items: battle items are items that temporarily change the stats of a user’s Pokemon, similar to some status moves. Battle items can be used during wild Pokemon battles and battles with NPC Trainers, but not during battles with other player Trainers. The battle items are as follows:
-
-- X Attack
-- X Defense
-- X Sp. Atk
-- X Sp. Def
-- X Speed
-- X Accuracy
-- Dire Hit
-- Guard Spec.
 
 #### Pokemon (Switching out)
 
@@ -412,17 +318,17 @@ A Pokemon is knocked out, or has the "Fainted" status condition if their current
 - Gaining effort values ('base points'): The defeated Pokemon causes all Pokemon that participated in its defeat and did not faint to gain effort values. This is determined by the species of Pokemon that was defeated. Pokemon with a combined total effort values of 510 cannot gain effort values. No effort values are added to a stat that has gained 255 effort values. 
 - Leveling up: At certain total experience point thresholds, the Pokemon will level up. Where these thresholds exist depend on the growth type of the Pokemon. Here are the six growth types and their growth functions, where *n* is the level of the Pokemon:
     - Erratic
-    [[https://github.com/StevensSEC/pokemonbattlelib/blob/main/wiki/erratic_formula.png]]
+        - [[https://github.com/StevensSEC/pokemonbattlelib/blob/main/wiki/erratic_formula.png]]
     - Fast
-    [[https://github.com/StevensSEC/pokemonbattlelib/blob/main/wiki/fast_formula.png]]
+        - [[https://github.com/StevensSEC/pokemonbattlelib/blob/main/wiki/fast_formula.png]]
     - Medium Fast
-    [[https://github.com/StevensSEC/pokemonbattlelib/blob/main/wiki/medium_fast_formula.png]]
+        - [[https://github.com/StevensSEC/pokemonbattlelib/blob/main/wiki/medium_fast_formula.png]]
     - Medium Slow
-    [[https://github.com/StevensSEC/pokemonbattlelib/blob/main/wiki/medium_slow_formula.png]]
+        - [[https://github.com/StevensSEC/pokemonbattlelib/blob/main/wiki/medium_slow_formula.png]]
     - Slow
-    [[https://github.com/StevensSEC/pokemonbattlelib/blob/main/wiki/slow_formula.png]]
+        - [[https://github.com/StevensSEC/pokemonbattlelib/blob/main/wiki/slow_formula.png]]
     - Fluctuating
-    [[https://github.com/StevensSEC/pokemonbattlelib/blob/main/wiki/fluctuating_formula.png]]
+        - [[https://github.com/StevensSEC/pokemonbattlelib/blob/main/wiki/fluctuating_formula.png]]
 - Learning moves: at certain levels, Pokemon will attempt to learn new moves in their learnset. Even if a Pokemon were to gain enough experience to level up multiple times, spanning across several moves in their learnset of moves, the Pokemon will have the opportunity to learn all moves they would have learned at each level.
 
 ### End of Battle
@@ -440,13 +346,3 @@ This is a setting that the player controls in the case of battling an NPC Traine
 Pokemon to faint.
 
 In battles against a player Trainer, "Set" is the default and cannot be changed.
-
-## Miscellaneous
-### All Natures and the stats they affect
-### Type effectiveness chart
-### List of all Pokemon available in Gen IV
-#### List of Pokemon whose base stats vary by Forme
-### List of all moves available in Gen IV
-#### List of moves that have no listed power
-#### List of moves that have no listed accuracy
-### What can affect the *other* factor in damage calculation
