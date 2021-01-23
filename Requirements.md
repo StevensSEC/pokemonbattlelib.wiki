@@ -386,21 +386,18 @@ There are various types of weather that can occur due to the Abilities or moves 
 A Pokemon is knocked out, or has the "Fainted" status condition if their current HP is 0. Upon knocking out a Pokemon, various changes to the opposing Pokemon occur in a battle against an NPC Trainer or a wild Pokemon:
 
 - Gaining experience points: A Pokemon gains experience depending on the base experience yield of the Pokemon that it knocked out. The experience gained is computed by the following formula:
-
-[[https://github.com/StevensSEC/pokemonbattlelib/blob/main/wiki/experience_delta_formula.png]]
-
-where:
-*a* is 1 or 1.5. *a* is 1 if the Pokemon is battled in the wild, and 1.5 if the Pokemon has been caught by an NPC Trainer.
-*b* is the base experience yield of the fainted Pokemon's species. *b* ranges from 36 to 608.
-*e* is equal to 1 or 1.5. *e* is 1 if the Pokemon is not holding a Lucky Egg, else *e* is 1.5.
-*L* is the level of the Pokemon that was knocked out.
-*s* is a value between 1 and 10. *s* is equal to:
-    - If no Pokemon in the party is holding an Exp. Share: the number of Pokemon that have participated in the battle with the fainted Pokemon and did not faint themselves
-    - If at least 1 Pokemon in the party is holding an Exp. Share: 
-        - When calculating the experience gained by a Pokemon that participated and did not faint: twice the number of Pokemon that participated in the battle with the fainted Pokemon and did not faint themselves
-        - When calculating the experience gained by a Pokemon holding an Exp. Share that did not participate in battle: twice the number of Pokemon holding an Exp. Share
-*t* is equal 1 or 1.5. *t* is 1 if the Pokemon that participated in the battle and did not faint was caught by the Trainer using them. *t* is 1.5 if the Pokemon that participated in the battle and did not faint was gained in a domestic trade.
-*v* is 1.
+    - [[https://github.com/StevensSEC/pokemonbattlelib/blob/main/wiki/experience_delta_formula.png]]
+    - *a* is 1 or 1.5. *a* is 1 if the Pokemon is battled in the wild, and 1.5 if the Pokemon has been caught by an NPC Trainer. 
+    - *b* is the base experience yield of the fainted Pokemon's species. *b* ranges from 36 to 608. 
+    - *e* is equal to 1 or 1.5. *e* is 1 if the Pokemon is not holding a Lucky Egg, else *e* is 1.5. 
+    - *L* is the level of the Pokemon that was knocked out. 
+    - *s* is a value between 1 and 10. *s* is equal to: 
+        - If no Pokemon in the party is holding an Exp. Share: the number of Pokemon that have participated in the battle with the fainted Pokemon and did not faint themselves
+            - If at least 1 Pokemon in the party is holding an Exp. Share: 
+                - When calculating the experience gained by a Pokemon that participated and did not faint: twice the number of Pokemon that participated in the battle with the fainted Pokemon and did not faint themselves
+                - When calculating the experience gained by a Pokemon holding an Exp. Share that did not participate in battle: twice the number of Pokemon holding an Exp. Share
+    - *t* is equal 1 or 1.5. *t* is 1 if the Pokemon that participated in the battle and did not faint was caught by the Trainer using them. *t* is 1.5 if the Pokemon that participated in the battle and did not faint was gained in a domestic trade. 
+    - *v* is 1. 
 
 - Gaining effort values ('base points'): The defeated Pokemon causes all Pokemon that participated in its defeat and did not faint to gain effort values. This is determined by the species of Pokemon that was defeated. Pokemon with a combined total effort values of 510 cannot gain effort values. No effort values are added to a stat that has gained 255 effort values. 
 - Leveling up: At certain total experience point thresholds, the Pokemon will level up. Where these thresholds exist depend on the growth type of the Pokemon. Here are the six growth types and their growth functions, where *n* is the level of the Pokemon:
