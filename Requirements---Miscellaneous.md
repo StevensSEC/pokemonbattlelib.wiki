@@ -1,0 +1,1310 @@
+# Miscellaneous
+
+These are various requirements in order to implement a battle system that did not fit cleanly in the above sections. This section also includes lists of objects that will need to be implemented.
+
+## All Natures and the stats they affect
+
+
+|            | Attack Down | Defense Down | Sp. Atk Down | Sp. Def Down | Speed Down |
+|------------|-------------|--------------|--------------|--------------|------------|
+| Attack Up  | Hardy       | Lonely       | Adamant      | Naughty      | Brave      |
+| Defense Up | Bold        | Docile       | Impish       | Lax          | Relaxed    |
+| Sp. Atk Up | Modest      | Mild         | Bashful      | Rash         | Quiet      |
+| Sp. Def Up | Calm        | Gentle       | Careful      | Quirky       | Sassy      |
+| Speed Up   | Timid       | Hasty        | Jolly        | Naive        | Serious    |
+
+## Type effectiveness chart
+
+[[https://github.com/StevensSEC/pokemonbattlelib/blob/main/wiki/type_chart.png]]
+
+(Chart copied from https://bulbapedia.bulbagarden.net/wiki/Type/Type_chart)
+
+## List of all Pokemon available in Gen IV
+
+- Bulbasaur
+- Ivysaur 
+- Venusaur
+- Charmander
+- Charmeleon
+- Charizard
+- Squirtle
+- Wartortle
+- Blastoise
+- Caterpie
+- Metapod
+- Butterfree
+- Weedle 	
+- Kakuna 	
+- Beedrill
+- Pidgey
+- Pidgeotto
+- Pidgeot
+- Rattata
+- Raticate
+- Spearow
+- Fearow
+- Ekans
+- Arbok
+- Pikachu
+- Raichu
+- Sandshrew
+- Sandslash
+- Nidoran-M
+- Nidorina
+- Nidoqueen
+- Nidoran-F
+- Nidorino
+- Nidoking
+- Clefairy
+- Clefable
+- Vulpix
+- Ninetales
+- Jigglypuff
+- Wigglytuff
+- Zubat
+- Golbat
+- Oddish
+- Gloom
+- Vileplume
+- Paras
+- Parasect
+- Venonat
+- Venomoth
+- Diglett
+- Dugtrio
+- Meowth
+- Persian
+- Psyduck
+- Golduck
+- Mankey
+- Primeape
+- Growlithe
+- Arcanine
+- Poliwag
+- Poliwhirl
+- Poliwrath
+- Abra
+- Kadabra
+- Alakazam
+- Machop
+- Machoke
+- Machamp
+- Bellsprout
+- Weepinbell
+- Victreebel
+- Tentacool
+- Tentacruel
+- Geodude
+- Graveler
+- Golem
+- Ponyta
+- Rapidash
+- Slowpoke
+- Slowbro
+- Magnemite
+- Magneton
+- Farfetch
+- Doduo
+- Dodrio
+- Seel
+- Dewgong
+- Grimer
+- Muk
+- Shellder
+- Cloyster
+- Gastly
+- Haunter
+- Gengar
+- Onix
+- Drowzee
+- Hypno
+- Krabby
+- Kingler
+- Voltorb
+- Electrode
+- Exeggcute
+- Exeggutor
+- Cubone
+- Marowak
+- Hitmonlee
+- Hitmonchan
+- Lickitung
+- Koffing
+- Weezing
+- Rhyhorn
+- Rhydon
+- Chansey
+- Tangela
+- Kangaskhan
+- Horsea
+- Seadra
+- Goldeen
+- Seaking
+- Staryu
+- Starmie
+- Mr. Mime
+- Scyther
+- Jynx
+- Electabuzz
+- Magmar
+- Pinsir
+- Tauros
+- Magikarp
+- Gyarados
+- Lapras
+- Ditto
+- Eevee
+- Vaporeon
+- Jolteon
+- Flareon
+- Porygon
+- Omanyte
+- Omastar
+- Kabuto
+- Kabutops
+- Aerodactyl
+- Snorlax
+- Articuno
+- Zapdos
+- Moltres
+- Dratini
+- Dragonair
+- Dragonite
+- Mewtwo
+- Mew
+- Chikorita
+- Bayleef
+- Meganium
+- Cyndaquil
+- Quilava
+- Typhlosion
+- Totodile
+- Croconaw
+- Feraligatr
+- Sentret
+- Furret
+- Hoothoot
+- Noctowl
+- Ledyba
+- Ledian
+- Spinarak
+- Ariados
+- Crobat
+- Chinchou
+- Lanturn
+- Pichu
+- Cleffa
+- Igglybuff
+- Togepi
+- Togetic
+- Natu
+- Xatu
+- Mareep
+- Flaaffy
+- Ampharos
+- Bellossom
+- Marill
+- Azumarill
+- Sudowoodo
+- Politoed
+- Hoppip
+- Skiploom
+- Jumpluff
+- Aipom
+- Sunkern
+- Sunflora
+- Yanma
+- Wooper
+- Quagsire
+- Espeon
+- Umbreon
+- Murkrow
+- Slowking
+- Misdreavus
+- Unown
+- Wobbuffet
+- Girafarig
+- Pineco
+- Forretress
+- Dunsparce
+- Gligar
+- Steelix
+- Snubbull
+- Granbull
+- Qwilfish
+- Scizor
+- Shuckle
+- Heracross
+- Sneasel
+- Teddiursa
+- Ursaring
+- Slugma
+- Magcargo
+- Swinub
+- Piloswine
+- Corsola
+- Remoraid
+- Octillery
+- Delibird
+- Mantine
+- Skarmory
+- Houndour
+- Houndoom
+- Kingdra
+- Phanpy
+- Donphan
+- Porygon2
+- Stantler
+- Smeargle
+- Tyrogue
+- Hitmontop
+- Smoochum
+- Elekid
+- Magby
+- Miltank
+- Blissey
+- Raikou
+- Entei
+- Suicune
+- Larvitar
+- Pupitar
+- Tyranitar
+- Lugia
+- Ho-oh
+- Celebi
+- Treecko
+- Grovyle
+- Sceptile
+- Torchic
+- Combusken
+- Blaziken
+- Mudkip
+- Marshtomp
+- Swampert
+- Poochyena
+- Mightyena
+- Zigzagoon
+- Linoone
+- Wurmple
+- Silcoon
+- Beautifly
+- Cascoon
+- Dustox
+- Lotad
+- Lombre
+- Ludicolo
+- Seedot
+- Nuzleaf
+- Shiftry
+- Taillow
+- Swellow
+- Wingull
+- Pelipper
+- Ralts
+- Kirlia
+- Gardevoir
+- Surskit
+- Masquerain
+- Shroomish
+- Breloom
+- Slakoth
+- Vigoroth
+- Slaking
+- Nincada
+- Ninjask
+- Shedinja
+- Whismur
+- Loudred
+- Exploud
+- Makuhita
+- Hariyama
+- Azurill
+- Nosepass
+- Skitty
+- Delcatty
+- Sableye
+- Mawile
+- Aron
+- Lairon
+- Aggron
+- Meditite
+- Medicham
+- Electrike
+- Manectric
+- Plusle
+- Minun
+- Volbeat
+- Illumise
+- Roselia
+- Gulpin
+- Swalot
+- Carvanha
+- Sharpedo
+- Wailmer
+- Wailord
+- Numel
+- Camerupt
+- Torkoal
+- Spoink
+- Grumpig
+- Spinda
+- Trapinch
+- Vibrava
+- Flygon
+- Cacnea
+- Cacturne
+- Swablu
+- Altaria
+- Zangoose
+- Seviper
+- Lunatone
+- Solrock
+- Barboach
+- Whiscash
+- Corphish
+- Crawdaunt
+- Baltoy
+- Claydol
+- Lileep
+- Cradily
+- Anorith
+- Armaldo
+- Feebas
+- Milotic
+- Castform
+- Kecleon
+- Shuppet
+- Banette
+- Duskull
+- Dusclops
+- Tropius
+- Chimecho
+- Absol
+- Wynaut
+- Snorunt
+- Glalie
+- Spheal
+- Sealeo
+- Walrein
+- Clamperl
+- Huntail
+- Gorebyss
+- Relicanth
+- Luvdisc
+- Bagon
+- Shelgon
+- Salamence
+- Beldum
+- Metang
+- Metagross
+- Regirock
+- Regice
+- Registeel
+- Latias
+- Latios
+- Kyogre
+- Groudon
+- Rayquaza
+- Jirachi
+- Deoxys
+- Turtwig
+- Grotle
+- Torterra
+- Chimchar
+- Monferno
+- Infernape
+- Piplup
+- Prinplup
+- Empoleon
+- Starly
+- Staravia
+- Staraptor
+- Bidoof
+- Bibarel
+- Kricketot
+- Kricketune
+- Shinx
+- Luxio
+- Luxray
+- Budew
+- Roserade
+- Cranidos
+- Rampardos
+- Shieldon
+- Bastiodon
+- Burmy
+- Wormadam
+- Mothim
+- Combee
+- Vespiquen
+- Pachirisu
+- Buizel
+- Floatzel
+- Cherubi
+- Cherrim
+- Shellos
+- Gastrodon
+- Ambipom
+- Drifloon
+- Drifblim
+- Buneary
+- Lopunny
+- Mismagius
+- Honchkrow
+- Glameow
+- Purugly
+- Chingling
+- Stunky
+- Skuntank
+- Bronzor
+- Bronzong
+- Bonsly
+- Mime Jr.
+- Happiny
+- Chatot
+- Spiritomb
+- Gible
+- Gabite
+- Garchomp
+- Munchlax
+- Riolu
+- Lucario
+- Hippopotas
+- Hippowdon
+- Skorupi
+- Drapion
+- Croagunk
+- Toxicroak
+- Carnivine
+- Finneon
+- Lumineon
+- Mantyke
+- Snover
+- Abomasnow
+- Weavile
+- Magnezone
+- Lickilicky
+- Rhyperior
+- Tangrowth
+- Electivire
+- Magmortar
+- Togekiss
+- Yanmega
+- Leafeon
+- Glaceon
+- Gliscor
+- Mamoswine
+- Porygon
+- Gallade
+- Probopass
+- Dusknoir
+- Froslass
+- Rotom
+- Uxie
+- Mesprit
+- Azelf
+- Dialga
+- Palkia
+- Heatran
+- Regigigas
+- Giratina
+- Cresselia
+- Phione
+- Manaphy
+- Darkrai
+- Shaymin
+- Arceus
+
+### List of Pokemon whose base stats vary by Forme
+
+- Deoxys
+- Wormadam
+- Rotom
+- Giratina
+- Shaymin
+
+## List of all moves available in Gen IV
+
+- Pound
+- Karate Chop
+- Double Slap
+- Comet Punch
+- Mega Punch
+- Pay Day
+- Fire Punch
+- Ice Punch
+- Thunder Punch
+- Scratch
+- Vise Grip
+- Guillotine
+- Razor Wind
+- Swords Dance
+- Cut
+- Gust
+- Wing Attack
+- Whirlwind
+- Fly
+- Bind
+- Slam
+- Vine Whip
+- Stomp
+- Double Kick
+- Mega Kick
+- Jump Kick
+- Rolling Kick
+- Sand Attack
+- Headbutt
+- Horn Attack
+- Fury Attack
+- Horn Drill
+- Tackle
+- Body Slam
+- Wrap
+- Take Down
+- Thrash
+- Double-Edge
+- Tail Whip
+- Poison Sting
+- Twineedle
+- Pin Missile
+- Leer
+- Bite
+- Growl
+- Roar
+- Sing
+- Supersonic
+- Sonic Boom
+- Disable
+- Acid
+- Ember
+- Flamethrower
+- Mist
+- Water Gun
+- Hydro Pump
+- Surf
+- Ice Beam
+- Blizzard
+- Psybeam
+- Bubble Beam
+- Aurora Beam
+- Hyper Beam
+- Peck
+- Drill Peck
+- Submission
+- Low Kick
+- Counter
+- Seismic Toss
+- Strength
+- Absorb
+- Mega Drain
+- Leech Seed
+- Growth
+- Razor Leaf
+- Solar Beam
+- Poison Powder
+- Stun Spore
+- Sleep Powder
+- Petal Dance
+- String Shot
+- Dragon Rage
+- Fire Spin
+- Thunder Shock
+- Thunderbolt
+- Thunder Wave
+- Thunder
+- Rock Throw
+- Earthquake
+- Fissure
+- Dig
+- Toxic
+- Confusion
+- Psychic
+- Hypnosis
+- Meditate
+- Agility
+- Quick Attack
+- Rage
+- Teleport
+- Night Shade
+- Mimic
+- Screech
+- Double Team
+- Recover
+- Harden
+- Minimize
+- Smokescreen
+- Confuse Ray
+- Withdraw
+- Defense Curl
+- Barrier
+- Light Screen
+- Haze
+- Reflect
+- Focus Energy
+- Bide
+- Metronome
+- Mirror Move
+- Self-Destruct
+- Egg Bomb
+- Lick
+- Smog
+- Sludge
+- Bone Club
+- Fire Blast
+- Waterfall
+- Clamp
+- Swift
+- Skull Bash
+- Spike Cannon
+- Constrict
+- Amnesia
+- Kinesis
+- Soft-Boiled
+- High Jump
+- Glare
+- Dream Eater
+- Poison Gas
+- Barrage
+- Leech Life
+- Lovely Kiss
+- Sky Attack
+- Transform
+- Bubble
+- Dizzy Punch
+- Spore
+- Flash
+- Psywave
+- Splash
+- Acid Armor
+- Crabhammer
+- Explosion
+- Fury Swipes
+- Bonemerang
+- Rest
+- Rock Slide
+- Hyper Fang
+- Sharpen
+- Conversion
+- Tri Attack
+- Super Fang
+- Slash
+- Substitute
+- Struggle
+- Sketch
+- Triple Kick
+- Thief
+- Spider Web
+- Mind Reader
+- Nightmare
+- Flame Wheel
+- Snore
+- Curse
+- Flail
+- Conversion 2
+- Aeroblast
+- Cotton Spore
+- Reversal
+- Spite
+- Powder Snow
+- Protect
+- Mach Punch
+- Scary Face
+- Feint Attack
+- Sweet Kiss
+- Belly Drum
+- Sludge Bomb
+- Mud-Slap
+- Octazooka
+- Spikes
+- Zap Cannon
+- Foresight
+- Destiny Bond
+- Perish Song
+- Icy Wind
+- Detect
+- Bone Rush
+- Lock-On
+- Outrage
+- Sandstorm
+- Giga Drain
+- Endure
+- Charm
+- Rollout
+- False Swipe
+- Swagger
+- Milk Drink
+- Spark
+- Fury Cutter
+- Steel Wing
+- Mean Look
+- Attract
+- Sleep Talk
+- Heal Bell
+- Return
+- Present
+- Frustration
+- Safeguard
+- Pain Split
+- Sacred Fire
+- Magnitude
+- Dynamic Punch
+- Megahorn
+- Dragon Breath
+- Baton Pass
+- Encore
+- Pursuit
+- Rapid Spin
+- Sweet Scent
+- Iron Tail
+- Metal Claw
+- Vital Throw
+- Morning Sun
+- Synthesis
+- Moonlight
+- Hidden Power
+- Cross Chop
+- Twister
+- Rain Dance
+- Sunny Day
+- Crunch
+- Mirror Coat
+- Psych Up
+- Extreme Speed
+- Ancient Power
+- Shadow Ball
+- Future Sight
+- Rock Smash
+- Whirlpool
+- Beat Up
+- Fake Out
+- Uproar
+- Stockpile
+- Spit Up
+- Swallow
+- Heat Wave
+- Hail
+- Torment
+- Flatter
+- Will-O-Wisp
+- Memento
+- Facade
+- Focus Punch
+- Smelling Salts
+- Follow Me
+- Nature Power
+- Charge
+- Taunt
+- Helping Hand
+- Trick
+- Role Play
+- Wish
+- Assist
+- Ingrain
+- Superpower
+- Magic Coat
+- Recycle
+- Revenge
+- Brick Break
+- Yawn
+- Knock Off
+- Endeavor
+- Eruption
+- Skill Swap
+- Imprison
+- Refresh
+- Grudge
+- Snatch
+- Secret Power
+- Dive
+- Arm Thrust
+- Camouflage
+- Tail Glow
+- Luster Purge
+- Mist Ball
+- Feather Dance
+- Teeter Dance
+- Blaze Kick
+- Mud Sport
+- Ice Ball
+- Needle Arm
+- Slack Off
+- Hyper Voice
+- Poison Fang
+- Crush Claw
+- Blast Burn
+- Hydro Cannon
+- Meteor Mash
+- Astonish
+- Weather Ball
+- Aromatherapy
+- Fake Tears
+- Air Cutter
+- Overheat
+- Odor Sleuth
+- Rock Tomb
+- Silver Wind
+- Metal Sound
+- Grass Whistle
+- Tickle
+- Cosmic Power
+- Water Spout
+- Signal Beam
+- Shadow Punch
+- Extrasensory
+- Sky Uppercut
+- Sand Tomb
+- Sheer Cold
+- Muddy Water
+- Bullet Seed
+- Aerial Ace
+- Icicle Spear
+- Iron Defense
+- Block
+- Howl
+- Dragon Claw
+- Frenzy Plant
+- Bulk Up
+- Bounce
+- Mud Shot
+- Poison Tail
+- Covet
+- Volt Tackle
+- Magical Leaf
+- Water Sport
+- Calm Mind
+- Leaf Blade
+- Dragon Dance
+- Rock Blast
+- Shock Wave
+- Water Pulse
+- Doom Desire
+- Psycho Boost
+- Roost
+- Gravity
+- Miracle Eye
+- Wake-Up
+- Hammer Arm
+- Gyro Ball
+- Healing Wish
+- Brine
+- Natural Gift
+- Feint
+- Pluck
+- Tailwind
+- Acupressure
+- Metal Burst
+- U-turn
+- Close Combat
+- Payback
+- Assurance
+- Embargo
+- Fling
+- Psycho Shift
+- Trump Card
+- Heal Block
+- Wring Out
+- Power Trick
+- Gastro Acid
+- Lucky Chant
+- Me First
+- Copycat
+- Power Swap
+- Guard Swap
+- Punishment
+- Last Resort
+- Worry Seed
+- Sucker Punch
+- Toxic Spikes
+- Heart Swap
+- Aqua Ring
+- Magnet Rise
+- Flare Blitz
+- Force Palm
+- Aura Sphere
+- Rock Polish
+- Poison Jab
+- Dark Pulse
+- Night Slash
+- Aqua Tail
+- Seed Bomb
+- Air Slash
+- X-Scissor
+- Bug Buzz
+- Dragon Pulse
+- Dragon Rush
+- Power Gem
+- Drain Punch
+- Vacuum Wave
+- Focus Blast
+- Energy Ball
+- Brave Bird
+- Earth Power
+- Switcheroo
+- Giga Impact
+- Nasty Plot
+- Bullet Punch
+- Avalanche
+- Ice Shard
+- Shadow Claw
+- Thunder Fang
+- Ice Fang
+- Fire Fang
+- Shadow Sneak
+- Mud Bomb
+- Psycho Cut
+- Zen Headbutt
+- Mirror Shot
+- Flash Cannon
+- Rock Climb
+- Defog
+- Trick Room
+- Draco Meteor
+- Discharge
+- Lava Plume
+- Leaf Storm
+- Power Whip
+- Rock Wrecker
+- Cross Poison
+- Gunk Shot
+- Iron Head
+- Magnet Bomb
+- Stone Edge
+- Captivate
+- Stealth Rock
+- Grass Knot
+- Chatter
+- Judgment
+- Bug Bite
+- Charge Beam
+- Wood Hammer
+- Aqua Jet
+- Attack Order
+- Defend Order
+- Heal Order
+- Head Smash
+- Double Hit
+- Roar of Time
+- Spacial Rend
+- Lunar Dance
+- Crush Grip
+- Magma Storm
+- Dark Void
+- Seed Flare
+- Ominous Wind
+- Shadow Force
+
+## All Items that can be used by a Trainer during a battle
+
+HP Restoring:
+
+- Potion
+- Super Potion
+- Hyper Potion
+- Max Potion
+- Full Restore
+- Berry Juice
+- Energy Powder
+- Energy Root
+- Fresh Water
+- Lemonade
+- Moomoo Milk
+- Rage Candy Bar
+- Sacred Ash
+- Soda Pop
+- Aguav Berry
+- Enigma Berry
+- Figy Berry
+- Iapapa Berry
+- Mago Berry
+- Oran Berry
+- Sitrus Berry
+- Wiki Berry
+
+ PP Restoring:
+
+- Elixir
+- Ether
+- Leppa Berry
+- Max Elixir
+- Max Ether
+
+Status Restoring:
+
+- Antidote
+- Aspear Berry
+- Awakening
+- Persim Berry
+- Blue Flute
+- Burn Heal
+- Cheri Berry
+- Chesto Berry
+- Full Heal
+- Full Restore
+- Heal Powder
+- Ice Heal
+- Lava Cookie
+- Lum Berry
+- Max Revive
+- Old Gateau
+- Paralyze Heal
+- Pecha Berry
+- Rage Candy Bar
+- Rawst Berry
+- Red Flute
+- Revive
+- Revival Herb
+- Sacred Ash
+- Yellow Flute
+
+Poke Balls:
+
+- Poke Ball
+- Great Ball
+- Ultra Ball
+- Master Ball
+- Safari Ball
+- Fast Ball
+- Level Ball
+- Lure Ball
+- Heavy Ball
+- Love Ball
+- Heavy Ball
+- Friend Ball
+- Moon Ball
+- Sport Ball
+- Net Ball
+- Nest Ball
+- Repeat Ball
+- Timer Ball
+- Luxury Ball
+- Premier Ball
+- Dive Ball
+- Dusk Ball
+- Heal Ball
+- Quick Ball
+- Park Ball
+
+Battle Items:
+
+- X Attack
+- X Defense
+- X Sp. Atk
+- X Sp. Def
+- X Speed
+- X Accuracy
+- Dire Hit
+- Guard Spec.
+
+## List of held items that affect a battle
+
+Berries:
+
+- Cheri Berry
+- Chesto Berry
+- Pecha Berry
+- Rawst Berry
+- Aspear Berry
+- Leppa Berry
+- Oran Berry
+- Persim Berry
+- Lum Berry
+- Sitrus Berry
+- Figy Berry
+- Wiki Berry
+- Mago Berry
+- Aguav Berry
+- Iapapa Berry
+- Razz Berry
+- Nanab Berry
+- Pinap Berry
+- Pomeg Berry
+- Kelpsy Berry
+- Qualot Berry
+- Hondew Berry
+- Grepa Berry
+- Tamato Berry
+- Occa Berry
+- Passho Berry
+- Wacan Berry
+- Rindo Berry
+- Yache Berry
+- Chople Berry
+- Kebia Berry
+- Shuca Berry
+- Coba Berry
+- Payapa Berry
+- Tanga Berry
+- Charti Berry
+- Kasib Berry
+- Haban Berry
+- Colbur Berry
+- Babiri Berry
+- Chilan Berry
+- Liechi Berry
+- Ganlon Berry
+- Salac Berry
+- Petaya Berry
+- Apicot Berry
+- Lansat Berry
+- Starf Berry
+- Enigma Berry
+- Micle Berry
+- Custap Berry
+- Jaboca Berry
+- Rowap Berry
+
+Power items:
+
+- Power Anklet
+- Power Band
+- Power Belt
+- Power Bracer
+- Power Lens
+- Power Weight
+
+Evolutionary Items:
+
+- Deep Sea Scale
+- Deep Sea Tooth
+- King's Rock
+- Metal Coat
+- Razor Claw
+- Razor Fang
+
+Experience affecting Items:
+
+- Exp. Share
+- Lucky Egg
+
+Incense:
+
+- Full Incense
+- Lax Incense
+- Luck Incense
+- Odd Incense
+- Rock Incense
+- Rose Incense
+- Sea Incense
+- Wave Incense
+
+Plates:
+
+- Draco Plate
+- Dread Plate
+- Earth Plate
+- Fist Plate
+- Flame Plate
+- Icicle Plate
+- Insect Plate
+- Iron Plate
+- Meadow Plate
+- Mind Plate
+- Sky Plate
+- Splash Plate
+- Spooky Plate
+- Stone Plate
+- Toxic Plate
+- Zap Plate
+
+Stat-enhancing items:
+
+- Stick
+- Light Ball
+- Lucky Punch
+- Metal Powder
+- Quick Powder
+- Soul Dew
+- Thick Club
+
+Type-enhancing items:
+
+- Black Belt
+- Black Glasses
+- Charcoal
+- Dragon Fang
+- Hard Stone
+- Magnet
+- Miracle Seed
+- Mystic Water
+- Never-Melt Ice
+- Poison Barb
+- Sharp Beak
+- Silk Scarf
+- Silver Powder
+- Soft Sand
+- Spell Tag
+- Twisted Spoon
+- Adamant Orb
+- Lustrous Orb
+- Griseous Orb
+
+Choice Items:
+
+- Choice Band
+- Choice Scarf
+- Choice Specs
+
+Damage-inflicting items:
+
+- Black Sludge
+- Sticky Barb
+- Life Orb
+
+Duration-extending items:
+
+- Grip Claw
+- Light Clay
+- Damp Rock
+- Heat Rock
+- Icy Rock
+- Smooth Rock
+
+Items with negative effects:
+
+- Flame Orb
+- Iron Ball
+- Lagging Tail
+- Macho Brace
+- Toxic Orb
+
+Items that activate at the end of the turn:
+
+- Leftovers
+
+Items that activate based on HP:
+
+- Berry Juice
+
+Note that these categories are not necessarily mutually exclusive, and that items that could be grouped in a later list are not in the effort of avoiding repetition.
+
+## What can affect the *other* factor in damage calculation
+
+*other* is multiplied by 0.5 if Light Screen is in effect on the target's side, the move used was a special move, and was not a critical hit.
+
+*other* is multiplied by 0.5 if Reflect is in effect on the target's side, the move used was a physical move, and was not a critical hit.
+
+*other* is multiplied by 2 if the user used Phantom Force and the target has the Minimized battle state.
+
+*other* is multiplied by 2 if the user used Surf and the target is in the semi-invulnerable state of using Dive.
+
+*other* is multiplied by 2 if the user used Whirlpool and the target is in the semi-invulnerable state of using Dive.
+
+*other* is multiplied by 0.75 if the user used a super-effective move against the target and the target's Ability is Filter.
+
+*other* is multiplied by 1.5 if the user scored a critical hit and the user's Ability is Sniper.
+
+*other* is multiplied by 0.75 if the user used a super-effective move against the target and the target's Ability is Solid Rock.
+
+*other* is multiplied by 2 is the move the user used was not very effective against the target and the user's Ability is Tinted Lens.
+
+*other* is multiplied by 0.5 if the user used a Normal-type attacking move and the target is holding a Chilan Berry. (The Chilan Berry is then consumed.)
+
+*other* is multiplied by 1.2 if the user lands a super-effective move against its target and is holding an Expert Belt.
+
+*other* is multiplied by 1.3 if the user is holding a Life Orb. (The user then takes damage equal to 1/10 of their max HP.)
+
+*other* is multiplied by a value between 1 and 2 while the holder is using a Metronome. Starting at 1, per consecutive use of the same move the value increases by 0.2.
+
+*other* is multiplied by 0.5 if the user uses a move whose type matches the type resist Berry that the target is holding. (The Berry is then consumed is multiplied by a value between 1 and 2 while the holder is using a Metronome. Starting at 1, per consecutive use of the same move the value increases by 0.2.
+
+*other* is multiplied by 0.5 if the user uses a move whose type matches the type resist Berry that the target is holding. (The Berry is then consumed.)
