@@ -2,6 +2,17 @@
 
 Goal: To simulate the battle rules of the single battle format of the 4th generation Pokemon games (Diamond, Pearl, Platinum, HeartGold, SoulSilver).
 
+## RNG
+
+Gen 4 games use a 32-bit Linear Congruential random number generator (LCRNG).
+
+This is the algorithm. `seed` is a number between 0 and 0xFFFFFFFF. The initial seed is usually derived from the device's date and time, and the delay between starting the game and pressing "Continue". When the generator is called, the result of the algorithm is copied into `seed`. In other words, if the generator has been called before, `seed` is the result from the previous call.
+```
+result = 0x41C64E6D * seed + 0x00006073
+```
+
+Source: https://bulbapedia.bulbagarden.net/wiki/Pseudorandom_number_generation_in_Pok%C3%A9mon
+
 ## Before the Battle
 
 - Each Trainer must have a party of no less than 1 and no more than 6 Pokemon.
