@@ -141,6 +141,9 @@ When a Trainer attempts to run away from a wild Pokemon battle, a calculation us
 
 [[https://github.com/StevensSEC/pokemonbattlelib/blob/main/wiki/escape_formula.png]]
 
+    A is the unmodified Speed of the player's active Pokémon,
+    B is the opposing Pokémon's unmodified Speed
+    C is the number of times the player has tried to escape during the battle (counting the current attempt).
 
 If the Trainer is successful, the battle ends immediately. If the Trainer is not successful, the wild Pokemon uses a move and the Trainer’s turn is skipped.
 
